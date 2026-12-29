@@ -1,0 +1,1 @@
+{"rules":{"favorites":{"$uid":{".read":"auth != null && auth.uid === $uid","$id":{".write":"auth != null && auth.uid === $uid && $id.matches(/^p([0-9]|1[01])$/)",".validate":"newData.val() === true"}}}}}
