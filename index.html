@@ -4,16 +4,42 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0b0a10;color:#faf9ff;font:16px Arial,sans-serif;color-scheme:dark}header,main,footer{width:min(1120px,91%);margin:auto}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{height:92px}button,input,a{font:inherit;color:inherit}button,a{cursor:pointer;background:none;border:0;text-decoration:none;padding:12px 17px;border-radius:30px;font-size:14px;font-weight:bold}button:hover,a:hover{background:#ffffff17}nav button,footer,p{color:#b4b1c3}nav .active{color:white;background:#211e2c}.logo{letter-spacing:3px;font-size:23px;padding:0;display:flex;align-items:center;gap:9px}.bars{display:flex;gap:3px;align-items:center}.bars i{width:4px;background:#bc9aff;border-radius:5px;height:13px}.bars i:nth-child(2){height:29px}.bars i:nth-child(3){height:21px}.primary,#account{background:#c9afff;color:#170e28}.primary:hover,#account:hover{background:#e2d5ff}#hero{position:relative;overflow:hidden;border-radius:30px;background:radial-gradient(ellipse at 75% 65%,#4a246c,transparent 52%),linear-gradient(112deg,#191526,#171029 65%,#301941);padding:48px 5%;border:1px solid #ffffff12}canvas{position:absolute;right:0;top:0;width:58%;height:100%;pointer-events:none}h1{font-size:clamp(44px,5.7vw,80px);letter-spacing:-.065em;line-height:.98;margin:18px 0;position:relative}em{color:#ccb1ff;font-style:normal}small{font:bold 11px monospace;letter-spacing:2px;color:#d4beff}p{line-height:1.55;margin:10px 0}#hero p{position:relative;max-width:44%}h2{font-size:clamp(24px,3vw,34px);letter-spacing:-1.3px;margin:36px 0 22px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{background:linear-gradient(110deg,color-mix(in srgb,var(--c) 13%,#121119),#16141e);border:1px solid #ffffff12;text-align:left;border-radius:21px;padding:22px;display:flex;align-items:center;gap:16px;font-size:18px;transition:.2s}.tile:hover{transform:translateY(-3px);border-color:var(--c)}.tile b{margin-left:auto;color:var(--c)}svg{width:52px;flex:none;color:var(--c)}.card{padding:16px;background:#18161f;border-radius:22px;min-width:0}.art{background:repeating-radial-gradient(ellipse at 80% 130%,transparent 0 6px,#fff4 7px,transparent 8px),linear-gradient(140deg,#110d22,var(--c));height:155px;border-radius:14px;display:flex;align-items:end;padding:14px;margin-bottom:12px}.art button{background:white;color:black;border-radius:50%;width:46px;height:46px;padding:0}.heart{font-size:25px;color:#dec2ff;padding:7px}.card p{font-size:14px}footer{margin-top:42px;border-top:1px solid #292631;padding:24px 0;font-size:13px}dialog{border:1px solid #373142;background:#17151e;color:white;border-radius:24px;padding:26px;width:min(440px,94%)}dialog::backdrop{background:#05040bcc;backdrop-filter:blur(8px)}input{border:1px solid #514762;border-radius:12px;background:#0f0d16;padding:14px;width:100%;margin:7px 0 16px}form button{width:100%}iframe{border:0;width:100%;margin:12px 0}#msg{color:#e7c4ff;overflow-wrap:anywhere}#notice{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#eee5ff;color:#201532;border-radius:20px;padding:12px 22px;z-index:3}#notice:empty{display:none}
 @media(max-width:760px){header{flex-wrap:wrap;height:auto;padding:20px 0}nav{order:3;width:100%;gap:0}nav button{padding:11px}#hero{padding:27px 6% 145px}#hero p{max-width:100%;font-size:14px}canvas{top:auto;bottom:-24px;width:100%;height:190px}.grid{grid-template-columns:1fr 1fr;gap:10px}.tile{padding:16px 9px;flex-direction:column;font-size:15px;gap:8px}.tile b{display:none}.card{grid-column:1/-1}footer{flex-wrap:wrap}.row{flex-wrap:wrap}h2{margin:26px 0 16px}.logo{font-size:20px}}
+[hidden]{display:none!important}
+body{background:radial-gradient(ellipse at 18% 0%,#1d1530,transparent 58%),#0b0a10;min-height:100vh}
+#gate{display:grid;grid-template-columns:1.16fr 1fr;width:min(1120px,92%);margin:2vh auto 4vh;border:1px solid #ffffff17;border-radius:32px;overflow:hidden;background:#15131d}
+#poster{position:relative;background:radial-gradient(ellipse at 45% 28%,#4c286c,transparent 62%),linear-gradient(160deg,#191526,#20162e);padding:48px;display:flex;flex-direction:column;justify-content:end;min-height:570px}
+#poster canvas{width:100%;height:58%;top:0;left:0}#poster h1{font-size:clamp(44px,5vw,71px);margin:285px 0 0}
+#auth{padding:42px clamp(24px,4vw,60px);align-self:center}#auth h2{margin:0 0 8px}#auth p{font-size:14px}
+#auth label{font-size:13px;font-weight:bold}#auth button{width:100%;padding:14px}
+#auth .google{background:#fff;color:#16131c;margin:12px 0 8px;display:flex;justify-content:center;align-items:center;gap:12px}
+.google svg{width:19px;height:19px}.or{display:flex;gap:12px;align-items:center;color:#aba6b9;font-size:12px;margin:12px 0 19px}.or:before,.or:after{content:'';flex:1;height:1px;background:#ffffff20}
+#auth .link{color:#d6beff;padding:11px 0;width:auto}button:disabled{opacity:.55;cursor:wait}#auth .row{gap:4px;flex-wrap:wrap}
+#feedback{color:#ffd4a9;line-height:1.4;margin-top:8px;font-size:14px}
+#welcome{padding:32px 0 4px}#hello{font-size:clamp(34px,4.6vw,64px);overflow-wrap:anywhere;line-height:1.14;margin:12px 0}
+#banner{padding:32px;background:radial-gradient(ellipse at 100% 80%,#593c7d,transparent 70%),#201830;border-radius:24px;margin:14px 0 22px;flex-wrap:wrap}#banner h2{margin:10px 0;font-size:clamp(25px,3vw,40px)}
+.art{height:185px;position:relative;overflow:hidden;background:radial-gradient(ellipse at var(--x) 90%,var(--c),transparent 65%),linear-gradient(var(--a),#130e24,#3d2c61)}
+.art:before{content:'';position:absolute;inset:-65%;background:repeating-radial-gradient(ellipse at 50% 50%,transparent 0 8px,#ffffff5e 9px,transparent 10px);transform:rotate(var(--a)) scaleX(.55)}
+.art button,.art small{position:relative;z-index:1}.art small{align-self:start;margin-left:auto;color:white;text-shadow:0 1px 5px #000}.art button:hover{transform:scale(1.09)}
+.card strong{font-size:20px;letter-spacing:-.6px}.card p{margin:0 0 6px}.card{border:1px solid #ffffff0d}.card:has(.playing){border-color:#b696ff}
+#deck{position:fixed;bottom:0;left:0;right:0;background:#17141ff7;border-top:1px solid #473857;z-index:5;padding:6px max(4%,(100vw - 1120px)/2) max(10px,env(safe-area-inset-bottom));backdrop-filter:blur(16px)}
+#deck iframe{display:block;height:80px;margin:0}#deck.full{inset:0;display:flex;flex-direction:column;justify-content:center;padding:5%;background:radial-gradient(ellipse at 50% 25%,#49316d,#0e0c15 80%)}
+#deck.full iframe{height:min(470px,64dvh)}#deck.full>*{width:min(720px,100%);margin:10px auto}
+#deck button,#deck a{padding:9px 10px}#deck .row{gap:4px}#deck .row div{margin-left:auto}#track{font-weight:bold;font-size:15px}
+body.listening{padding-bottom:160px}body.expanded{overflow:hidden}#notice{z-index:8;bottom:24px}body.listening #notice{bottom:155px}
+@media(max-width:760px){#gate{display:block;margin:0 auto}#poster{min-height:155px;padding:20px}#poster h1{margin:0;font-size:clamp(30px,7vw,46px)}#poster canvas{width:54%;height:100%;left:47%;bottom:0}#auth{padding:24px 20px 16px}#banner{padding:20px}#welcome{padding:10px 0}#deck button,#deck a{font-size:12px;padding:10px 6px}#track{font-size:13px}#deck .row{flex-wrap:wrap}#deck.full iframe{height:min(420px,57dvh)}.card .row{flex-wrap:nowrap}}
 </style>
-<header><button class="logo" onclick="home()"><span class="bars"><i></i><i></i><i></i><i></i></span>PSŸLØ</button><nav><button onclick="home()">Mon mood</button><button onclick="catalog()">Explorer</button><button onclick="catalog(true)">♡ Favoris</button></nav><button id="account" onclick="login()">Connexion</button></header>
-<main><section id="hero"><canvas width="1200" height="700"></canvas><small>01 / 02　•　TON HUMEUR</small><h1>Ton esprit.<br>Ton mood.<br><em>Ta musique.</em></h1><p>Choisis ton humeur et trouve la playlist Spotify qui te correspond.</p></section><section id="view"></section></main>
+<header><button class="logo" onclick="home()"><span class="bars"><i></i><i></i><i></i><i></i></span>PSŸLØ</button><nav hidden><button onclick="home()">Mon mood</button><button onclick="catalog()">Explorer</button><button onclick="catalog(true)">♡ Favoris</button></nav><button hidden id="account" onclick="profile()">Mon compte</button></header>
+<section id="gate"><div id="poster"><canvas width="1200" height="700"></canvas><h1>Ton esprit.<br>Ton mood.<br><em>Ta musique.</em></h1></div><section id="auth"><p role="status">Ouverture de ton espace…</p></section></section>
+<main hidden><section id="welcome"><small>MON ESPACE</small><h1 id="hello"></h1></section><section id="view"></section></main>
+<aside id="deck" hidden aria-label="Lecteur"><div class="row"><span id="track"></span><div><a id="external" target="_blank" rel="noopener">Spotify ↗</a><button id="size" onclick="expand(!deck.classList.contains('full'))">Réduire</button><button onclick="stop()" aria-label="Arrêter et fermer">✕</button></div></div><div id="embed"></div></aside>
 <footer>PSŸLØ　·　Sélection musicale indépendante<button onclick="privacy()">Confidentialité</button></footer>
 <dialog id="modal"><div class="row"><strong>PSŸLØ</strong><button onclick="modal.close()" aria-label="Fermer">✕</button></div><div id="bodybox"></div><p id="msg" role="status"></p></dialog><div id="notice" role="status"></div>
 <script>
-const $=s=>document.querySelector(s),view=$('#view'),hero=$('#hero'),modal=$('dialog'),box=$('#bodybox'),msg=$('#msg')
+const $=s=>document.querySelector(s),view=$('#view'),modal=$('dialog'),box=$('#bodybox'),msg=$('#msg')
 const ctx=$('canvas').getContext('2d'),grad=ctx.createLinearGradient(200,40,1040,640)
 ;['#83faff','#a283ff','#ec9bff','#ff86a8'].forEach((c,i)=>grad.addColorStop(i/3,c))
 function draw(t){
+ if(document.querySelector("#gate").hidden){setTimeout(()=>requestAnimationFrame(draw),500);return}
  ctx.clearRect(0,0,1200,700);ctx.strokeStyle=grad;ctx.lineWidth=1.6
  for(let j=0;j<125;j++){
  let a=j*.05027,r=228+72*Math.cos(3*a+t*.00045)
@@ -25,10 +51,71 @@ const moods=['Heureux','Triste','Stressé','Fatigué','Énergique','Rêveur'],go
 const faces=['M15 27 Q24 40 33 27','M15 34 Q24 22 33 34','M14 30 L19 27 24 31 29 27 34 30','M19 30 Q24 33 29 30','M15 27 H33 Q24 43 15 27','M16 28 Q24 35 32 28']
 function icon(i){return '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="24" cy="24" r="21" fill="currentColor" fill-opacity=".09"/><path d="'+(i===3||i===5?'M12 19 Q16 23 20 19 M28 19 Q32 23 36 19':'M16 17v4 M32 17v4')+' '+faces[i]+'"/></svg>'}
 let mood=0,page=0,favs=[],user=null,cloud,unsub,timer
-function select(n){page=n;hero.hidden=n!==0;document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('active',i===n));window.scrollTo(0,0)}
+function select(n){page=n;document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('active',i===n));window.scrollTo(0,0)}
 function tiles(list,fn){return '<div class="grid">'+list.map((x,i)=>'<button class="tile" style="--c:'+colors[i]+'" onclick="'+fn+'('+i+')">'+icon(i)+x+'<b>↗</b></button>').join('')+'</div>'}
-function home(){select(0);view.innerHTML='<h2>Comment tu te sens ?</h2>'+tiles(moods,'need')}
-function need(i){mood=i;select(0);hero.hidden=true;view.innerHTML='<button onclick="home()">← '+moods[i]+'</button> <small>02 / 02</small><h2>De quoi as-tu besoin ?</h2>'+tiles(goals,'results')}
+let saved=null,ready=false,playing=-1,editing=false
+const gate=$('#gate'),authBox=$('#auth'),deck=$('#deck'),main=$('main'),nav=$('nav'),account=$('#account')
+function notify(s){clearTimeout(timer);$('#notice').textContent=s;timer=setTimeout(()=>$('#notice').textContent='',3800)}
+function openBox(html){box.innerHTML=html;msg.textContent='';modal.showModal()}
+modal.onclose=()=>box.replaceChildren()
+function privacy(){openBox('<h2>Confidentialité</h2><p>Firebase Authentication gère ton compte. Ton dernier choix d’humeur et de besoin ainsi que tes favoris sont conservés dans ta base privée en Belgique. Chaque changement remplace ton choix précédent. Tu peux effacer ce choix dans Mon compte et retirer chaque favori avec le cœur.</p><p>Le lecteur Spotify se charge à ta demande. Spotify reçoit alors des informations de connexion et peut utiliser des cookies. Certains titres sont limités à des extraits.</p>')}
+function sign(mode='login'){
+ if(user)return
+ const join=mode==='join',reset=mode==='reset'
+ authBox.innerHTML='<h2>'+(join?'Créer mon compte':reset?'Mot de passe oublié ?':'Bienvenue sur PSŸLØ')+'</h2><p>'+(reset?'Reçois un lien de réinitialisation par e-mail.':join?'Garde tes favoris et retrouve ton humeur sur tous tes appareils.':'Connecte-toi pour retrouver ta musique.')+'</p>'+
+ (reset?'':'<button class="google" id="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5 5 0 0 1-2.2 3.32v2.76h3.57c2.09-1.92 3.27-4.75 3.27-8.09Z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.76c-.99.66-2.26 1.05-3.71 1.05-2.86 0-5.29-1.93-6.16-4.53H2.15v2.84A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.15a11 11 0 0 0 0 9.88Z"/><path fill="#EA4335" d="M12 5.37c1.62 0 3.06.56 4.2 1.64l3.15-3.15A10.56 10.56 0 0 0 12 1a11 11 0 0 0-9.85 6.06L5.84 9.9C6.71 7.3 9.14 5.37 12 5.37Z"/></svg>Continuer avec Google</button><div class="or">ou par e-mail</div>')+
+ '<form>'+(join?'<label>Pseudo<input name="nick" autocomplete="nickname" minlength="2" maxlength="24" pattern="[a-zA-Z0-9_À-ÿ.]{2,24}" title="Lettres, chiffres, point ou tiret bas" required></label>':'')+'<label>Adresse e-mail<input name="mail" required type="email" autocomplete="email"></label>'+
+ (reset?'':'<label>Mot de passe<input required type="password" name="pass" autocomplete="'+(join?'new':'current')+'-password" minlength="'+(join?8:1)+'" '+(join?'placeholder="8 caractères minimum"':'')+'></label>')+
+ '<button class="primary">'+(join?'Créer mon compte':reset?'Envoyer le lien':'Se connecter')+'</button></form><div id="feedback" role="status"></div><div class="row"><button id="alt" class="link">'+(mode==='login'?'Créer mon compte':'Retour à la connexion')+'</button>'+(mode==='login'?'<button class="link" id="reset">Mot de passe oublié ?</button>':'')+'</div>'
+ $('#alt').onclick=()=>sign(mode==='login'?'join':'login')
+ if($('#reset'))$('#reset').onclick=()=>sign('reset')
+ async function run(fn){
+ const feedback=$('#feedback'),buttons=authBox.querySelectorAll('button')
+ buttons.forEach(b=>b.disabled=true);feedback.textContent='Un instant…'
+ try{await fn();if(reset)feedback.textContent='Si le compte existe, consulte tes e-mails.'}
+ catch(e){feedback.textContent=({'auth/popup-closed-by-user':'Connexion annulée.','auth/popup-blocked':'Autorise les fenêtres de connexion ou utilise ton e-mail.','auth/too-many-requests':'Trop de tentatives. Réessaie plus tard.','auth/network-request-failed':'Vérifie ta connexion Internet.','auth/email-already-in-use':'Essaie de te connecter avec cette adresse.'})[e.code]||'Connexion impossible. Vérifie tes informations ou essaie une autre méthode.'}
+ finally{buttons.forEach(b=>b.disabled=false)}
+ }
+ if(!reset)$('#google').onclick=()=>run(()=>cloud.google())
+ $('form').onsubmit=e=>{e.preventDefault();const data=new FormData(e.target);run(()=>cloud[mode](data.get('mail').trim(),data.get('pass'),data.get('nick')))}
+}
+function greet(){
+ const nick=(user.displayName||user.email?.split('@')[0]||'toi').trim().replace(/^@/,'').split(/\s/)[0]
+ $('#hello').textContent=(new Date().getHours()>=18?'Bonsoir':'Bonjour')+', @'+nick
+}
+function profile(){
+ if(!user)return
+ openBox('<h2>Mon compte</h2><p id="email"></p><button id="erase">Effacer mon humeur</button><button class="primary" id="exit">Se déconnecter</button>')
+ $('#email').textContent=user.email
+ $('#erase').onclick=async()=>{try{await cloud.save(user.uid,null);modal.close();saved=null;home()}catch{msg.textContent='Suppression impossible.'}}
+ $('#exit').onclick=()=>cloud.logout().catch(()=>msg.textContent='Déconnexion impossible.')
+}
+function session(u){
+ unsub?.();stop();modal.close();user=u;ready=false;editing=false;favs=[];saved=null;view.replaceChildren();$('#hello').textContent=''
+ main.hidden=nav.hidden=account.hidden=!u;gate.hidden=!!u
+ if(!u){sign();return}
+ authBox.replaceChildren();greet();view.innerHTML='<p>Chargement de ton espace…</p>'
+ unsub=cloud.listen(u)
+}
+function home(){
+ if(!user||!ready)return
+ editing=false;select(0);if(saved===null)choose();else results(saved)
+}
+function choose(){
+ if(!user||!ready)return
+ editing=true;select(0);view.innerHTML='<small>01 / 02　•　TON HUMEUR</small><h2>Comment tu te sens ?</h2>'+tiles(moods,'need')+'<p>Ton dernier choix sera enregistré sur ton compte. Tu peux l’effacer à tout moment.</p>'+(saved===null?'':'<button onclick="home()">Annuler</button>')
+}
+function need(i){
+ if(!user||!ready)return
+ mood=i;view.innerHTML='<button onclick="choose()">← '+moods[i]+'</button> <small>02 / 02</small><h2>De quoi as-tu besoin ?</h2>'+tiles(goals,'saveMood')
+}
+async function saveMood(j){
+ if(!user||!ready)return
+ const u=user,value=mood*6+j
+ editing=false;saved=value;results(value);notify('Enregistrement…')
+ try{await cloud.save(u.uid,value);if(user===u)notify('Humeur enregistrée')}
+ catch{if(user===u)notify('Humeur non enregistrée. Réessaie.')}
+}
 const music=[
 ['Chill Hits','Pop douce','37i9dQZF1DX4WYpdgoIcn6'],
 ['Peaceful Piano','Piano acoustique','37i9dQZF1DX4sWSpwq3LiO'],
@@ -41,53 +128,92 @@ const music=[
 ['Jazz Vibes','Jazz et hip-hop','37i9dQZF1DX0SM0LYsmbMT'],
 ['Rock Classics','Rock intemporel','37i9dQZF1DWXRqgorJj26U'],
 ['Sleep','Ambiance nocturne','37i9dQZF1DWZd79rJ6a7lp'],
-['Deep Sleep','Nappes sonores','37i9dQZF1DWYcDQ1hSjOpY']]
-const all=music.map((_,i)=>i),prefs=[[3,7,6,0],[1,0,8,3],[5,1,4,11],[10,5,0,3],[2,6,9,7],[8,4,11,1]]
-function results(j){
- const pair=[2*j,2*j+1],p=prefs[mood],ids=[...new Set([...p.filter(i=>pair.includes(i)),...pair,...p])].slice(0,3)
- view.innerHTML='<button onclick="need('+mood+')">← Changer de besoin</button><h2>'+moods[mood]+' · '+goals[j]+'</h2><p>Deux sélections pour ton objectif et une pour ton humeur.</p><div class="grid"></div>';cards(ids)
+['Deep Sleep','Nappes sonores','37i9dQZF1DWYcDQ1hSjOpY'],
+['Mood Booster','Pop lumineuse et refrains entraînants','37i9dQZF1DX3rxVfibe1L0'],
+['mint','Dance et électro de club','37i9dQZF1DX4dyzvuaRJ0n'],
+['Acoustic Chill','Guitares folk et voix douces','37i9dQZF1DWYGZAMYFDM8S'],
+['Sad Songs','Ballades mélancoliques','37i9dQZF1DX7qK8ma5wgG1'],
+['Dreampop Classics','Guitares aériennes et voix lointaines','37i9dQZF1DXcNf6sH1qnKU'],
+['Calm Vibes','Textures calmes et enveloppantes','37i9dQZF1DX1s9knjP51Oa']]
+const all=music.map((_,i)=>i)
+const names=['En douceur','Touches de brume','Pleine puissance','Grand soleil','Dans ma bulle','Café de nuit','Sous les néons','Sur les ondes','Velours','À fond','Nuit calme','En apesanteur','Après la pluie','Décharge','À fleur de peau','Tout bas','Horizon flou','Lâcher prise']
+const types=['Se détendre','Se motiver','Se concentrer','Danser','S’évader','S’endormir']
+const picks=[
+ [[0,14,8],[12,3,7],[8,5,4],[6,3,13],[16,9,7],[10,1,17]],
+ [[14,1,15],[0,12,3],[1,5,4],[7,6,12],[15,16,14],[1,10,11]],
+ [[17,1,14],[5,12,2],[4,5,1],[0,6,13],[14,16,8],[17,11,10]],
+ [[1,17,0],[12,7,2],[5,8,4],[3,6,7],[0,16,14],[11,10,1]],
+ [[8,0,17],[2,9,13],[4,8,5],[13,6,2],[9,13,16],[17,10,11]],
+ [[14,0,1],[12,0,9],[5,4,8],[6,13,7],[16,8,14],[10,11,17]]
+]
+function results(value){
+ const i=Math.floor(value/6),j=value%6
+ view.innerHTML='<section id="banner" class="row"><div><small>TON HUMEUR</small><h2>'+moods[i]+' · '+goals[j]+'</h2></div><button class="primary" onclick="choose()">Changer d’humeur</button></section><h2>Ta sélection</h2><div class="grid"></div>'
+ cards(picks[i][j])
 }
-function catalog(saved=false){select(saved?2:1);view.innerHTML='<h2>'+(saved?'Mes favoris':'Explorer les playlists')+'</h2>'+(saved?'<p>'+(user?'Synchronisation avec ton compte Firebase.':'Favoris sur cet appareil uniquement. Connecte-toi pour utiliser tes favoris en ligne.')+'</p>':'<input aria-label="Recherche" placeholder="Rechercher un titre, un style…" oninput="search(this.value)">')+'<div class="grid"></div>';cards(saved?favs:all)}
-function search(v){cards(all.filter(i=>music[i].join(' ').toLowerCase().includes(v.trim().toLowerCase())))}
-function cards(ids){$('.grid').innerHTML=ids.map(i=>'<article class="card"><div class="art" style="--c:'+colors[(i*5+Math.floor(i/6))%6]+'"><button aria-label="Écouter '+music[i][0]+'" onclick="play('+i+')">▶</button></div><div class="row"><strong>'+music[i][0]+'</strong><button class="heart" data-id="'+i+'" aria-label="Favori '+music[i][0]+'" onclick="favorite('+i+')"></button></div><p>'+music[i][1]+'</p></article>').join('')||'<p>'+(page===2?'Ajoute une playlist avec le cœur pour la retrouver ici.':'Aucun résultat.')+'</p>';hearts()}
-function hearts(){document.querySelectorAll('.heart').forEach(b=>{let yes=favs.includes(+b.dataset.id);b.textContent=yes?'♥':'♡';b.setAttribute('aria-pressed',yes)})}
-function openBox(html){box.innerHTML=html;msg.textContent='';modal.showModal()}
-modal.onclose=()=>box.replaceChildren()
-function play(i){let url='https://open.spotify.com/playlist/'+music[i][2];openBox('<h2>'+music[i][0]+'</h2><iframe title="Spotify" height="352" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" src="'+url.replace('/playlist','/embed/playlist')+'"></iframe><a target="_blank" rel="noopener" href="'+url+'">Ouvrir sur Spotify ↗</a><p>La lecture peut être limitée à des extraits.</p>')}
-function privacy(){openBox('<h2>Confidentialité</h2><p>Ton humeur et ton besoin restent en mémoire le temps de la page. Les favoris invités restent dans ce navigateur. Avec un compte, Firebase Authentication gère ton adresse e-mail et ta connexion. Seuls les identifiants de tes favoris sont associés à ton compte dans Realtime Database en Belgique.</p><p>En ouvrant le lecteur, tu contactes Spotify, qui peut utiliser des cookies. Tu peux retirer chaque favori avec le cœur.</p><button onclick="clearLocal()">Effacer les favoris invités</button>')}
-function clearLocal(){localStorage.removeItem('psylo-guest');if(!user)sync([]);modal.close()}
-function notify(s){clearTimeout(timer);$('#notice').textContent=s;timer=setTimeout(()=>$('#notice').textContent='',3500)}
-function sync(ids){favs=ids;if(page===2)catalog(true);else hearts()}
-function guest(){try{return all.filter(i=>JSON.parse(localStorage.getItem('psylo-guest')||'[]').includes(i))}catch{return []}}
-async function favorite(i){
- const add=!favs.includes(i)
- try{if(user){await cloud.write(user.uid,i,add)}else{let ids=add?[...favs,i]:favs.filter(x=>x!==i);localStorage.setItem('psylo-guest',JSON.stringify(ids));sync(ids)}
- notify(add?'Favori ajouté':'Favori retiré')}catch{notify('Enregistrement impossible. Vérifie ta connexion.')}
+function catalog(savedOnly=false){
+ if(!user||!ready)return
+ editing=false;select(savedOnly?2:1)
+ view.innerHTML='<h2>'+(savedOnly?'Mes favoris':'Explorer les ambiances')+'</h2>'+(savedOnly?'':'<input aria-label="Recherche" placeholder="Rechercher une ambiance, un style…" oninput="filterMusic(this.value)">')+'<div class="grid"></div>'
+ cards(savedOnly?favs:all)
 }
-function login(mode='login'){
- if(user){openBox('<h2>Mon compte</h2><p id="email"></p><button class="primary" onclick="logout()">Se déconnecter</button>');$('#email').textContent=user.email;return}
- let title={login:'Connexion',join:'Créer mon compte',reset:'Réinitialiser mon mot de passe'}[mode]
- openBox('<h2>'+title+'</h2><form><label>Adresse e-mail<input name="mail" type="email" autocomplete="email" required></label>'+(mode==='reset'?'':'<label>Mot de passe<input name="pass" type="password" minlength="'+(mode==='join'?8:1)+'" autocomplete="'+(mode==='join'?'new':'current')+'-password" required></label>')+'<button class="primary">'+title+'</button></form><button id="alt">'+(mode==='login'?'Créer mon compte':'Retour à la connexion')+'</button>'+(mode==='login'?'<button id="reset">Mot de passe oublié ?</button>':''))
- $('#alt').onclick=()=>login(mode==='login'?'join':'login');if($('#reset'))$('#reset').onclick=()=>login('reset')
- $('form').onsubmit=async e=>{
- e.preventDefault();let form=e.target,b=form.querySelector('button');if(!cloud){msg.textContent='Firebase indisponible. Vérifie ta connexion et recharge la page.';return}
- b.disabled=true;msg.textContent='Un instant…'
- try{await cloud[mode](form.mail.value.trim(),form.pass?.value);if(mode==='reset')msg.textContent='Si le compte existe, consulte tes e-mails.';else{modal.close();notify('Bienvenue sur PSŸLØ !')}}
- catch(err){msg.textContent=err.code==='auth/too-many-requests'?'Trop de tentatives. Réessaie plus tard.':mode==='join'?'Inscription impossible. Vérifie ton adresse ou essaie de te connecter.':'Vérifie tes identifiants et ta connexion.'}finally{b.disabled=false}
+function filterMusic(v){cards(all.filter(i=>(names[i]+' '+music[i][1]+' '+music[i][0]).toLowerCase().includes(v.trim().toLowerCase())))}
+function cards(ids){
+ $('.grid').innerHTML=ids.map(i=>'<article class="card"><div class="art" style="--c:'+colors[(i*5+Math.floor(i/6))%6]+';--a:'+(i*47+32)+'deg;--x:'+(i*31%100)+'%"><button class="trigger" data-i="'+i+'" aria-label="Écouter '+names[i]+'" onclick="play('+i+')">▶</button><small>PSŸLØ　/　'+String(i+1).padStart(2,'0')+'</small></div><div class="row"><strong>'+names[i]+'</strong><button class="heart" data-id="'+i+'" aria-label="Favori '+names[i]+'" onclick="favorite('+i+')"></button></div><p>'+music[i][1]+'</p></article>').join('')||'<p>'+(page===2?'Ajoute une ambiance avec le cœur pour la retrouver ici.':'Aucun résultat.')+'</p>'
+ hearts();highlight()
+}
+function highlight(){document.querySelectorAll('.trigger').forEach(b=>b.classList.toggle('playing',+b.dataset.i===playing))}
+function play(i){
+ if(!user||!ready)return
+ if(i!==playing){
+ playing=i;$('#track').textContent=names[i]
+ const url='https://open.spotify.com/playlist/'+music[i][2]
+ $('#external').href=url
+ const frame=document.createElement('iframe')
+ frame.title='Spotify • '+music[i][0];frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';frame.src=url.replace('/playlist','/embed/playlist')+'?theme=0'
+ $('#embed').replaceChildren(frame)
  }
+ deck.hidden=false;document.body.classList.add('listening');expand(true);highlight()
 }
-async function logout(){try{await cloud.logout();modal.close()}catch{msg.textContent='Déconnexion impossible.'}}
-home();sync(guest())
+function expand(full){
+ deck.classList.toggle('full',full);document.body.classList.toggle('expanded',full)
+ $('#size').textContent=full?'↙ Réduire':'↗ Agrandir';main.inert=nav.inert=$('footer').inert=$('header').inert=full
+ $('#size').focus({preventScroll:true})
+}
+function stop(){playing=-1;deck.hidden=true;$('#embed').replaceChildren();document.body.classList.remove('listening');expand(false);highlight()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&deck.classList.contains('full'))expand(false)})
+function hearts(){document.querySelectorAll('.heart').forEach(b=>{let yes=favs.includes(+b.dataset.id);b.textContent=yes?'♥':'♡';b.setAttribute('aria-pressed',yes)})}
+async function favorite(i){
+ if(!user||!ready)return
+ const add=!favs.includes(i)
+ try{await cloud.write(user.uid,i,add);notify(add?'Favori ajouté':'Favori retiré')}catch{notify('Enregistrement impossible. Vérifie ta connexion.')}
+}
 async function init(){
  const load=n=>import('https://www.gstatic.com/firebasejs/11.10.0/firebase-'+n+'.js')
  const [app,a,d]=await Promise.all(['app','auth','database'].map(load))
  const fb=app.initializeApp({apiKey:'AIzaSyC0tdJWLE0FbunnMo0eAlgxYzsMemgoNr0',authDomain:'psylo-music.firebaseapp.com',projectId:'psylo-music',appId:'1:937431166165:web:f995f8bb9cb03652f9c65c',databaseURL:'https://psylo-music-default-rtdb.europe-west1.firebasedatabase.app'})
  const auth=a.getAuth(fb),db=d.getDatabase(fb)
- cloud={login:(e,p)=>a.signInWithEmailAndPassword(auth,e,p),join:(e,p)=>a.createUserWithEmailAndPassword(auth,e,p),reset:e=>a.sendPasswordResetEmail(auth,e),logout:()=>a.signOut(auth),write:(uid,i,add)=>d.set(d.ref(db,'favorites/'+uid+'/p'+i),add?true:null)}
- a.onAuthStateChanged(auth,u=>{
- unsub?.();user=u;$('#account').textContent=u?'Mon compte':'Connexion';sync(u?[]:guest())
- if(u)unsub=d.onValue(d.ref(db,'favorites/'+u.uid),s=>{if(user===u)sync(all.filter(i=>s.child('p'+i).val()===true))},()=>notify('Synchronisation indisponible'))
- })
+ const path=(key,uid)=>d.ref(db,key+'/'+uid)
+ cloud={
+ google:()=>a.signInWithPopup(auth,new a.GoogleAuthProvider()),
+ login:(e,p)=>a.signInWithEmailAndPassword(auth,e,p),
+ join:async(e,p,n)=>{const created=await a.createUserWithEmailAndPassword(auth,e,p);try{await a.updateProfile(created.user,{displayName:n});if(user===created.user)greet()}catch{notify('Pseudo indisponible. Ton compte a été créé.')}},reset:e=>a.sendPasswordResetEmail(auth,e),logout:()=>a.signOut(auth),
+ write:(uid,i,add)=>d.set(d.ref(db,'favorites/'+uid+'/p'+i),add?true:null),
+ save:(uid,v)=>d.set(path('moods',uid),v),
+ listen:u=>{
+ const offFav=d.onValue(path('favorites',u.uid),s=>{
+ if(user!==u)return
+ favs=all.filter(i=>s.child('p'+i).val()===true);if(page===2&&ready)cards(favs);else hearts()
+ },()=>notify('Favoris indisponibles'))
+ const offMood=d.onValue(path('moods',u.uid),s=>{
+ if(user!==u)return
+ const v=s.val();saved=Number.isInteger(v)&&v>=0&&v<36?v:null
+ const first=!ready;ready=true
+ if(first||(!editing&&page===0))home()
+ },()=>{if(user===u){ready=true;home();notify('Impossible de récupérer ton humeur.')}})
+ return ()=>{offFav();offMood()}
+ }}
+ a.onAuthStateChanged(auth,session)
 }
-init().catch(()=>notify('Mode invité • Firebase indisponible'))
+init().catch(()=>{authBox.innerHTML='<h2>Connexion indisponible</h2><p>Vérifie ton accès à Internet puis réessaie.</p><button class="primary" onclick="location.reload()">Réessayer</button>'})
 </script></html>
